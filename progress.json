@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T20:40:24.525Z",
+  "generated_at": "2026-12-17T20:40:27.174Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -52,6 +52,97 @@
       "last_pushed_at": "2025-08-25T23:51:15.078Z",
       "language": "python",
       "lines": 11
+    },
+    "problem:68": {
+      "kind": "problem",
+      "id": "68",
+      "title": "Find the column space of a matrix",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/68",
+      "path": "problems/0068-find-the-column-space-of-a-matrix",
+      "first_solved_at": "2025-08-26T01:36:15.650Z",
+      "last_pushed_at": "2025-08-26T01:36:15.650Z",
+      "language": "python",
+      "lines": 27
+    },
+    "problem:76": {
+      "kind": "problem",
+      "id": "76",
+      "title": "Calculate Cosine Similarity Between Vectors",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/76",
+      "path": "problems/0076-calculate-cosine-similarity-between-vectors",
+      "first_solved_at": "2025-08-26T01:45:03.891Z",
+      "last_pushed_at": "2025-08-26T01:45:03.891Z",
+      "language": "python",
+      "lines": 5
+    },
+    "problem:3": {
+      "kind": "problem",
+      "id": "3",
+      "title": "Reshape Matrix",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/3",
+      "path": "problems/0003-reshape-matrix",
+      "first_solved_at": "2025-08-26T14:39:51.523Z",
+      "last_pushed_at": "2025-08-26T14:39:51.523Z",
+      "language": "python",
+      "lines": 15
+    },
+    "problem:5": {
+      "kind": "problem",
+      "id": "5",
+      "title": "Scalar Multiplication of a Matrix",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/5",
+      "path": "problems/0005-scalar-multiplication-of-a-matrix",
+      "first_solved_at": "2025-08-26T14:41:42.981Z",
+      "last_pushed_at": "2025-08-26T14:41:42.981Z",
+      "language": "python",
+      "lines": 3
+    },
+    "problem:65": {
+      "kind": "problem",
+      "id": "65",
+      "title": "Implement Compressed Row Sparse Matrix (CSR) Format Conversion",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/65",
+      "path": "problems/0065-implement-compressed-row-sparse-matrix-csr-format-conversion",
+      "first_solved_at": "2025-08-26T15:26:23.935Z",
+      "last_pushed_at": "2025-08-26T15:26:23.935Z",
+      "language": "python",
+      "lines": 17
+    },
+    "problem:66": {
+      "kind": "problem",
+      "id": "66",
+      "title": "Implement Orthogonal Projection of a Vector onto a Line",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/66",
+      "path": "problems/0066-implement-orthogonal-projection-of-a-vector-onto-a-line",
+      "first_solved_at": "2025-08-26T15:31:40.265Z",
+      "last_pushed_at": "2025-08-26T15:31:40.265Z",
+      "language": "python",
+      "lines": 12
+    },
+    "problem:67": {
+      "kind": "problem",
+      "id": "67",
+      "title": "Implement Compressed Column Sparse Matrix Format (CSC)",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/67",
+      "path": "problems/0067-implement-compressed-column-sparse-matrix-format-csc",
+      "first_solved_at": "2025-08-26T21:18:13.080Z",
+      "last_pushed_at": "2025-08-26T21:18:13.080Z",
+      "language": "python",
+      "lines": 19
     }
   }
 }
