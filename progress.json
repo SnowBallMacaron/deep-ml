@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T20:40:27.174Z",
+  "generated_at": "2026-12-17T20:40:29.801Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -143,6 +143,58 @@
       "last_pushed_at": "2025-08-26T21:18:13.080Z",
       "language": "python",
       "lines": 19
+    },
+    "problem:27": {
+      "kind": "problem",
+      "id": "27",
+      "title": "Transformation Matrix from Basis B to C",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/27",
+      "path": "problems/0027-transformation-matrix-from-basis-b-to-c",
+      "first_solved_at": "2025-09-01T17:30:51.337Z",
+      "last_pushed_at": "2025-09-01T17:30:51.337Z",
+      "language": "python",
+      "lines": 5
+    },
+    "problem:7": {
+      "kind": "problem",
+      "id": "7",
+      "title": "Matrix Transformation ",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/7",
+      "path": "problems/0007-matrix-transformation",
+      "first_solved_at": "2025-09-01T17:46:28.825Z",
+      "last_pushed_at": "2025-09-01T17:46:28.825Z",
+      "language": "python",
+      "lines": 10
+    },
+    "problem:8": {
+      "kind": "problem",
+      "id": "8",
+      "title": "Calculate 2x2 Matrix Inverse",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/8",
+      "path": "problems/0008-calculate-2x2-matrix-inverse",
+      "first_solved_at": "2025-09-01T17:49:38.553Z",
+      "last_pushed_at": "2025-09-01T17:49:38.553Z",
+      "language": "python",
+      "lines": 7
+    },
+    "problem:9": {
+      "kind": "problem",
+      "id": "9",
+      "title": "Matrix times Matrix ",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/9",
+      "path": "problems/0009-matrix-times-matrix",
+      "first_solved_at": "2025-09-01T18:00:44.887Z",
+      "last_pushed_at": "2025-09-01T18:00:44.887Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
