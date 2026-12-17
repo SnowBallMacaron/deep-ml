@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T20:40:32.403Z",
+  "generated_at": "2026-12-17T20:40:34.761Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -208,6 +208,52 @@
       "last_pushed_at": "2025-09-02T16:08:17.221Z",
       "language": "python",
       "lines": 23
+    },
+    "math:32": {
+      "kind": "math",
+      "id": "32",
+      "title": "Softmax and Cross-Entropy",
+      "difficulty": "medium",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/32",
+      "path": "math/0032-softmax-and-cross-entropy",
+      "first_solved_at": "2026-12-17T19:55:41.989Z",
+      "last_pushed_at": "2026-12-17T19:55:41.989Z"
+    },
+    "math:24": {
+      "kind": "math",
+      "id": "24",
+      "title": "Information Theory: Entropy",
+      "difficulty": "medium",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/24",
+      "path": "math/0024-information-theory-entropy",
+      "first_solved_at": "2026-12-17T20:04:54.947Z",
+      "last_pushed_at": "2026-12-17T20:04:54.947Z"
+    },
+    "math:38": {
+      "kind": "math",
+      "id": "38",
+      "title": "Log-Likelihood Gradients",
+      "difficulty": "medium",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/38",
+      "path": "math/0038-log-likelihood-gradients",
+      "first_solved_at": "2026-12-17T20:18:16.483Z",
+      "last_pushed_at": "2026-12-17T20:18:16.483Z"
+    },
+    "problem:23": {
+      "kind": "problem",
+      "id": "23",
+      "title": "Softmax Activation Function Implementation ",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/23",
+      "path": "problems/0023-softmax-activation-function-implementation",
+      "first_solved_at": "2026-12-17T20:39:37.642Z",
+      "last_pushed_at": "2026-12-17T20:39:37.642Z",
+      "language": "python",
+      "lines": 20
     }
   }
 }
