@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T20:40:34.761Z",
+  "generated_at": "2026-12-17T20:40:36.990Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -218,7 +218,7 @@
       "url": "https://www.deep-ml.com/math-problems/32",
       "path": "math/0032-softmax-and-cross-entropy",
       "first_solved_at": "2026-12-17T19:55:41.989Z",
-      "last_pushed_at": "2026-12-17T19:55:41.989Z"
+      "last_pushed_at": "2026-12-17T20:40:36.987Z"
     },
     "math:24": {
       "kind": "math",
@@ -229,7 +229,7 @@
       "url": "https://www.deep-ml.com/math-problems/24",
       "path": "math/0024-information-theory-entropy",
       "first_solved_at": "2026-12-17T20:04:54.947Z",
-      "last_pushed_at": "2026-12-17T20:04:54.947Z"
+      "last_pushed_at": "2026-12-17T20:40:36.987Z"
     },
     "math:38": {
       "kind": "math",
@@ -240,7 +240,7 @@
       "url": "https://www.deep-ml.com/math-problems/38",
       "path": "math/0038-log-likelihood-gradients",
       "first_solved_at": "2026-12-17T20:18:16.483Z",
-      "last_pushed_at": "2026-12-17T20:18:16.483Z"
+      "last_pushed_at": "2026-12-17T20:40:36.987Z"
     },
     "problem:23": {
       "kind": "problem",
